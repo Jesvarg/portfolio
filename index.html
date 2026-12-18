@@ -1,340 +1,270 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es" data-color-scheme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Genaro Vargas - Desarrollador Backend</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portafolio de Genaro Vargas, desarrollador backend especializado en .NET, APIs y datos.">
+    <title>Genaro Vargas — Backend .NET</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-          
 </head>
 <body>
-    <!-- Header -->
     <header class="header">
-        <nav class="nav container">
-            <div class="nav__brand">
-                <h3></h3>
-            </div>
-            <ul class="nav__menu">
-                <li><a href="#home" class="nav__link">Inicio</a></li>
-                <li><a href="#about" class="nav__link">Sobre mí</a></li>
-                <li><a href="#skills" class="nav__link">Skills</a></li>
-                <li><a href="#projects" class="nav__link">Proyectos</a></li>
+        <nav class="nav container" aria-label="Navegación principal">
+            <a class="nav__brand" href="#home" aria-label="Inicio — Genaro Vargas">
+                <span class="nav__brand-mark">GV</span>
+                <span class="nav__brand-label">Backend .NET</span>
+            </a>
+
+            <ul id="main-menu" class="nav__menu">
+                <li><a href="#about" class="nav__link">Perfil</a></li>
+                <li><a href="#experience" class="nav__link">Experiencia</a></li>
+                <li><a href="#skills" class="nav__link">Capacidades</a></li>
+                <li><a href="#projects" class="nav__link">Trabajo</a></li>
                 <li><a href="#contact" class="nav__link">Contacto</a></li>
             </ul>
+
             <div class="nav__actions">
-                <button class="theme-toggle" aria-label="Cambiar tema">
-                    <span class="theme-toggle__icon" data-lucide="sun"></span>
+                <button class="theme-toggle" type="button" aria-label="Cambiar a tema claro">
+                    <span class="theme-toggle__icon" aria-hidden="true">☼</span>
                 </button>
-                <button class="mobile-menu-toggle" aria-label="Menú móvil">
-                    <span class="mobile-menu__icon" data-lucide="menu"></span>
+                <button class="mobile-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu">
+                    <span class="mobile-menu__icon" aria-hidden="true">+</span>
                 </button>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero__content">
-                <div class="hero__text">
-                    <h1 class="hero__title">
-                        <span class="hero__name">Genaro Vargas</span>
-                    </h1>
-                    <p class="hero__subtitle">Desarrollador Backend .NET</p>
-                    <p class="hero__description">Creando aplicaciones web modernas y escalables, siguiendo las mejores prácticas</p>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <p class="eyebrow"><span class="eyebrow__line"></span> Desarrollo backend · .NET</p>
+                    <h1>Desarrollador backend con <em>C# y .NET.</em></h1>
+                    <p class="hero__description">Trabajo con código existente, nuevas funcionalidades y todo lo necesario para que una aplicación siga siendo mantenible.</p>
                     <div class="hero__actions">
-                        <a href="#projects" class="btn btn--primary">Ver Proyectos</a>
-                        <a href="#contact" class="btn btn--outline">Contactar</a>
+                        <a href="#experience" class="btn btn--primary">Ver experiencia <span aria-hidden="true">↗</span></a>
+                        <a href="#contact" class="btn btn--text">Contactar <span aria-hidden="true">↓</span></a>
+                    </div>
+                    <p class="hero__meta"><span>01</span> Desarrollo profesional desde 2024</p>
+                </div>
+
+                <aside class="hero__signal" aria-label="Situación profesional actual">
+                    <div class="signal__top"><span>GV / 01</span><span>Portafolio 2026</span></div>
+                    <div class="signal__orb" aria-hidden="true"></div>
+                    <p class="signal__label">Ahora</p>
+                    <h2>SUNVEON.</h2>
+                    <div class="signal__list">
+                        <div><span>01</span><b>Sector</b><small>Energía</small></div>
+                        <div><span>02</span><b>Tipo</b><small>Plataforma SaaS</small></div>
+                        <div><span>03</span><b>Desde</b><small>Marzo 2026</small></div>
+                    </div>
+                </aside>
+            </div>
+            <div class="container hero__footer"><span>Scroll para explorar</span><span class="hero__footer-line"></span><span>01—06</span></div>
+        </section>
+
+        <section id="about" class="about section section--paper">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow"><span class="eyebrow__line"></span> 02 / Perfil</p>
+                    <h2>Sobre mí</h2>
+                </div>
+                <div class="about__grid">
+                    <p class="about__lead reveal">Me gusta entender cómo está hecho un sistema antes de tocarlo y dejarlo más claro que cuando llegué.</p>
+                    <div class="about__body reveal">
+                        <p>Soy Genaro Vargas. Desde 2024 desarrollo y mantengo software para resolver problemas concretos, primero en el sector naval y después en equipos de producto.</p>
+                        <p>Aquí he reunido mi experiencia, las herramientas que uso y algunos proyectos personales.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section__header">
-                <h2 class="section__title">Sobre mí</h2>
-            </div>
-            <div class="about__content">
-                <div class="about__text">
-                    <p>Soy un desarrollador Backend con experiencia construyendo aplicaciones web limpias a través de proyectos personales y aprendizaje continuo.</p>
-                    <p>Me especializo en entorno .NET, arquitecturas limpias, APIs RESTful, MVC y bases de datos, aunque también disfruto creando experiencias de usuario en el frontend.</p>
+        <section id="experience" class="experience section">
+            <div class="container">
+                <div class="section-heading section-heading--split reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__line"></span> 03 / Experiencia profesional</p>
+                        <h2>Lo que he estado haciendo.</h2>
+                    </div>
+                    <p class="section-heading__note">Mi recorrido profesional hasta ahora.</p>
+                </div>
+
+                <div class="experience__list">
+                    <article class="experience-row reveal">
+                        <div class="experience-row__date">03—2026<br><span>Actual</span></div>
+                        <div class="experience-row__content">
+                            <p class="experience-row__company">SUNVEON</p>
+                            <h3>Desarrollador Backend .NET</h3>
+                            <p>Desarrollo y evolución de una plataforma SaaS para análisis y simulación de sistemas energéticos y energías renovables.</p>
+                            <ul>
+                                <li>Modernización de un backend legacy en C# y ASP.NET Core hacia Clean Architecture, DDD y CQRS.</li>
+                                <li>Desarrollo de APIs REST, lógica de negocio y un modelo de datos normalizado.</li>
+                                <li>Suite de más de 1000 tests de caracterización e integración con xUnit y WebApplicationFactory.</li>
+                            </ul>
+                            <div class="experience-row__stack">Entity Framework Core · Dapper · PostgreSQL · Docker · GitHub Actions · Azure</div>
+                        </div>
+                    </article>
+
+                    <article class="experience-row reveal">
+                        <div class="experience-row__date">11—2024<br><span>12—2025</span></div>
+                        <div class="experience-row__content">
+                            <p class="experience-row__company">TÉCNICAS Y SERVICIOS DE INGENIERÍA S.L.</p>
+                            <h3>Desarrollador de Software</h3>
+                            <p>Desarrollo de soluciones para digitalizar y analizar procesos técnicos del sector naval.</p>
+                            <ul>
+                                <li>Mantenimiento y nuevas funcionalidades en una plataforma interna con C# y ASP.NET Core.</li>
+                                <li>Dashboards interactivos y visualización de datos para análisis de vibraciones y mapas de cavitación.</li>
+                                <li>Pipelines ETL para procesar datos de instrumentación desde XML, SQL Server y MongoDB.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="education-line reveal">
+                    <span>Formación</span>
+                    <p>Desarrollo de Aplicaciones Web — Tajamar · Administración de Bases de Datos — Academia Colón · Ingeniería Civil — ITESA</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-    <div class="container">
-        <div class="section__header">
-            <h2 class="section__title">Mis Habilidades</h2>
-            <p class="section__subtitle">Tecnologías con las que he trabajado</p>
-        </div>
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-heading section-heading--split reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__line"></span> 04 / Stack técnico</p>
+                        <h2>Tecnologías con las que trabajo.</h2>
+                    </div>
+                    <p class="section-heading__note">Las herramientas que uso con más frecuencia.</p>
+                </div>
 
-        <div class="bento-grid">
-            <!-- Frontend -->
-            <div class="bento-card" style="--card-color: var(--color-primary);">
-                <h3>Frontend</h3>
-                <div class="tech-badges">
-                    <!-- Core -->
-                    <span class="tech-badge">
-                        <i class="devicon-javascript-plain colored"></i> JavaScript
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-html5-plain colored"></i> HTML5
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-css3-plain colored"></i> CSS3
-                    </span>
-                    <!-- Frameworks -->
-                    <span class="tech-badge">
-                        <i class="devicon-react-original colored"></i> React
-                    </span>
-                    <!-- Additional -->
-                    <span class="tech-badge">
-                        <i class="devicon-bootstrap-plain colored"></i> Bootstrap
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-tailwindcss-plain colored"></i> Tailwind
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-jquery-plain colored"></i> jQuery
-                    </span>
+                <div class="skills__list">
+                    <article class="skill-row reveal">
+                        <span class="skill-row__number">01</span>
+                        <div><h3>Backend</h3><p>C# · .NET 6/8 · ASP.NET Core · Web API · REST APIs · Python · Entity Framework Core · Dapper · LINQ</p></div>
+                        <span class="skill-row__arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="skill-row reveal">
+                        <span class="skill-row__number">02</span>
+                        <div><h3>Arquitectura</h3><p>Clean Architecture · DDD · CQRS · SOLID · MediatR · Dependency Injection · OOP</p></div>
+                        <span class="skill-row__arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="skill-row reveal">
+                        <span class="skill-row__number">03</span>
+                        <div><h3>Datos</h3><p>SQL Server · PostgreSQL · MongoDB · SQL · ETL</p></div>
+                        <span class="skill-row__arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="skill-row reveal">
+                        <span class="skill-row__number">04</span>
+                        <div><h3>Testing</h3><p>xUnit · WebApplicationFactory · Unit Testing · Integration Testing · Characterization Testing · Postman</p></div>
+                        <span class="skill-row__arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="skill-row reveal">
+                        <span class="skill-row__number">05</span>
+                        <div><h3>Cloud / DevOps</h3><p>AWS · Azure · Docker · Git · GitHub Actions · CI/CD</p></div>
+                        <span class="skill-row__arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="skill-row reveal">
+                        <span class="skill-row__number">06</span>
+                        <div><h3>Seguridad</h3><p>JWT · ASP.NET Identity</p></div>
+                        <span class="skill-row__arrow" aria-hidden="true">↗</span>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <!-- Backend -->
-            <div class="bento-card" style="--card-color: var(--color-error);">
-                <h3>Backend</h3>
-                <div class="tech-badges">
-                    <span class="tech-badge">
-                        <i class="devicon-csharp-plain colored"></i> C#
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-dotnetcore-plain colored"></i> .NET
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-python-plain colored"></i> Python
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-flask-original colored"></i> Flask
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-swagger-plain colored"></i> Swagger
-                    </span>
+        <section id="projects" class="projects section section--paper">
+            <div class="container">
+                <div class="section-heading section-heading--split reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__line"></span> 05 / Proyectos personales</p>
+                        <h2>Algunos proyectos que he construido.</h2>
+                    </div>
+                    <p class="section-heading__note">Además del trabajo, sigo construyendo para aprender y probar ideas.</p>
+                </div>
+
+                <div class="project-list">
+                    <article class="project-row reveal">
+                        <div class="project-row__index">01 / featured</div>
+                        <div class="project-row__media"><img src="https://i.imgur.com/uEEpsbe.jpeg" alt="Vista de la plataforma de comercio electrónico" loading="lazy" decoding="async"></div>
+                        <div class="project-row__body">
+                            <p class="project-row__kicker">E-commerce · ASP.NET Core 8</p>
+                            <h3>E-commerce</h3>
+                            <p>Aplicación de comercio electrónico con catálogo, carrito, pedidos, inventario, panel de administración y usuarios por roles.</p>
+                            <div class="project-row__stack"><span>ASP.NET Core 8</span><span>Clean Architecture</span><span>SQL Server / Identity</span></div>
+                            <a class="project-row__link" href="https://github.com/Jesvarg/ecommerce" target="_blank" rel="noreferrer">Ver código <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-row reveal">
+                        <div class="project-row__index">02 / system</div>
+                        <div class="project-row__media"><img src="https://i.imgur.com/LB5T0Qt.jpeg" alt="Vista de la aplicación de finanzas personales" loading="lazy" decoding="async"></div>
+                        <div class="project-row__body">
+                            <p class="project-row__kicker">Finanzas · Datos y visualización</p>
+                            <h3>Finanzas personales</h3>
+                            <p>Aplicación para controlar finanzas personales con reportes y gráficas.</p>
+                            <div class="project-row__stack"><span>.NET 8</span><span>React</span><span>Azure</span></div>
+                            <a class="project-row__link" href="https://github.com/Jesvarg/App-Finanzas" target="_blank" rel="noreferrer">Ver código <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-row reveal">
+                        <div class="project-row__index">03 / interface</div>
+                        <div class="project-row__media"><img src="https://i.imgur.com/Tyg8s17.jpeg" alt="Vista del chatbot con IA" loading="lazy" decoding="async"></div>
+                        <div class="project-row__body">
+                            <p class="project-row__kicker">IA · Conversación</p>
+                            <h3>Chatbot con IA</h3>
+                            <p>Aplicación web de chatbot con Flask, Google Gemini AI y autenticación mediante JWT.</p>
+                            <div class="project-row__stack"><span>Python</span><span>Flask</span><span>SQLAlchemy</span></div>
+                            <a class="project-row__link" href="https://github.com/Jesvarg/chat-bot" target="_blank" rel="noreferrer">Ver código <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-row reveal">
+                        <div class="project-row__index">04 / utility</div>
+                        <div class="project-row__media"><img src="https://i.imgur.com/r3smpaX.jpeg" alt="Vista de la aplicación de gestión de libros" loading="lazy" decoding="async"></div>
+                        <div class="project-row__body">
+                            <p class="project-row__kicker">Gestión · Roles y acceso</p>
+                            <h3>Gestión de libros</h3>
+                            <p>Biblioteca personal con autenticación por roles y una interfaz sencilla para organizar lecturas.</p>
+                            <div class="project-row__stack"><span>Python</span><span>Flask</span><span>React</span></div>
+                            <a class="project-row__link" href="https://github.com/Jesvarg/gestion-libros-flask" target="_blank" rel="noreferrer">Ver código <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <!-- Databases -->
-            <div class="bento-card" style="--card-color: var(--color-warning);">
-                <h3>Bases de Datos</h3>
-                <div class="tech-badges">
-                    <span class="tech-badge">
-                        <i class="devicon-microsoftsqlserver-plain colored"></i> SQL Server
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-mysql-plain colored"></i> MySQL
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-oracle-plain colored"></i> Oracle
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-postgresql-plain colored"></i> PostgreSQL
-                    </span>
-
-                    
+        <section id="contact" class="contact section">
+            <div class="container contact__grid">
+                <div class="contact__intro reveal">
+                    <p class="eyebrow"><span class="eyebrow__line"></span> 06 / Contacto</p>
+                    <h2>Si quieres contactarme, aquí estoy.</h2>
+                </div>
+                <div class="contact__details reveal">
+                    <p>Puedes encontrarme en estos enlaces.</p>
+                    <div class="contact__links">
+                        <a href="tel:+34604386778"><span>Teléfono</span><b>604 38 67 78</b><i aria-hidden="true">↗</i></a>
+                        <a href="mailto:jesus_varg7@hotmail.com"><span>Email</span><b>jesus_varg7@hotmail.com</b><i aria-hidden="true">↗</i></a>
+                        <a href="https://linkedin.com/in/genaro-j-vargas" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>genaro-j-vargas</b><i aria-hidden="true">↗</i></a>
+                        <a href="https://github.com/Jesvarg" target="_blank" rel="noreferrer"><span>GitHub</span><b>Jesvarg</b><i aria-hidden="true">↗</i></a>
+                    </div>
                 </div>
             </div>
+        </section>
+    </main>
 
-            <!-- Entornos de Trabajo -->
-            <div class="bento-card" style="--card-color: var(--color-success);">
-                <h3>Entornos de Trabajo</h3>
-                <div class="tech-badges">
-                    <span class="tech-badge">
-                        <i class="devicon-amazonwebservices-plain colored"></i> AWS
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-azure-plain colored"></i> Azure
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-docker-plain colored"></i> Docker
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-git-plain colored"></i> Git
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-github-plain colored"></i> GitHub
-                    </span>
-                    <span class="tech-badge">
-                        <i class="devicon-githubactions-plain colored"></i> GitHub Actions
-                    </span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section__header">
-                <h2 class="section__title">Mis Proyectos</h2>
-                <p class="section__subtitle">Algunos de mis proyectos destacados</p>
-            </div>
-            <div class="projects__grid">
-                <article class="project-card">
-                    <div class="project-card__image">
-                        <img src="https://i.imgur.com/uEEpsbe.jpeg" alt="E-commerce Platform" loading="lazy">
-                        <div class="project-card__overlay">
-                            <div class="project-card__actions">
-                                <a href="https://github.com/Jesvarg/ecommerce" class="btn btn--sm btn--outline" target="_blank">
-                                    <span data-lucide="github"></span>
-                                    Código
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card__content">
-                        <h3 class="project-card__title">E-commerce</h3>
-                        <p class="project-card__description">Plataforma de comercio electrónico con carrito de compras, pagos integrados, panel de administración, autenticación, etc.</p>
-                        <div class="project-card__tags">
-                            <span class="tag">C#</span>
-                            <span class="tag">.NET</span>
-                            <span class="tag">Entity Framework</span>
-                            <span class="tag">SQL Server</span>
-                            <span class="tag">Razor</span>
-                            <span class="tag">Stripe</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">jQuery</span>
-                            <span class="tag">Bootstrap</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-card__image">
-                        <img src="https://i.imgur.com/LB5T0Qt.jpeg" alt="App de Finanzas Personales" loading="lazy">
-                        <div class="project-card__overlay">
-                            <div class="project-card__actions">
-                                <a href="https://github.com/Jesvarg/App-Finanzas" class="btn btn--sm btn--outline" target="_blank">
-                                    <span data-lucide="github"></span>
-                                    Código
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card__content">
-                        <h3 class="project-card__title">App de Finanzas Personales</h3>
-                        <p class="project-card__description">Control de finanzas personales con reportes y gráficas; arquitectura limpia y escalable construida con .NET 8 y React.</p>
-                        <div class="project-card__tags">
-                            <span class="tag">C#</span>
-                            <span class="tag">.NET</span>
-                            <span class="tag">Entity Framework</span>
-                            <span class="tag">SQL Server</span>
-                            <span class="tag">React</span>
-                            <span class="tag">Tailwind</span>
-                            <span class="tag">Azure</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-card__image">
-                        <img src="https://i.imgur.com/Tyg8s17.jpeg" alt="Chatbot con IA" loading="lazy">
-                        <div class="project-card__overlay">
-                            <div class="project-card__actions">
-                                <a href="https://github.com/Jesvarg/chat-bot" class="btn btn--sm btn--outline" target="_blank">
-                                    <span data-lucide="github"></span>
-                                    Código
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card__content">
-                        <h3 class="project-card__title">Chatbot con IA</h3>
-                        <p class="project-card__description">Aplicación web de chatbot inteligente con Flask, Google Gemini AI, autenticación mediante JWT.</p>
-                        <div class="project-card__tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Flask</span>
-                            <span class="tag">SQLAlchemy</span>
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-card__image">
-                        <img src="https://i.imgur.com/r3smpaX.jpeg" alt="App de Gestión de Libros" loading="lazy">
-                        <div class="project-card__overlay">
-                            <div class="project-card__actions">
-                                <a href="https://github.com/Jesvarg/gestion-libros-flask" class="btn btn--sm btn--outline" target="_blank">
-                                    <span data-lucide="github"></span>
-                                    Código
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card__content">
-                        <h3 class="project-card__title">App de Gestión de Libros</h3>
-                        <p class="project-card__description">Aplicación de gestión de una biblioteca personal sencilla con autenticación por roles.</p>
-                        <div class="project-card__tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Flask</span>
-                            <span class="tag">SQLAlchemy</span>
-                            <span class="tag">React</span>
-                            <span class="tag">Tailwind</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section__header">
-                <h2 class="section__title">Contáctame</h2>
-                <p class="section__subtitle">Mis redes sociales</p>
-            </div>
-            <div class="contact__content">
-                <a href="mailto:jesus_varg7@hotmail.com" class="contact__link">
-                    <span data-lucide="mail"></span>
-                </a>
-                <a href="https://linkedin.com/in/genaro-j-vargas" class="contact__link" target="_blank">
-                    <span data-lucide="linkedin"></span>
-                </a>
-                <a href="https://github.com/Jesvarg" class="contact__link" target="_blank">
-                    <span data-lucide="github"></span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer__content">
-                <div class="footer__info">
-                    <h3>Genaro Vargas</h3>
-                </div>
-            </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Genaro Vargas</p>
-            </div>
+        <div class="container footer__content">
+            <span>GV / Backend .NET</span>
+            <span>© 2026 Genaro Vargas</span>
+            <a href="#home">Volver arriba ↑</a>
         </div>
     </footer>
-    <script src="https://unpkg.com/lucide@0.294.0"></script>
+
     <script src="app.js"></script>
 </body>
 </html>
